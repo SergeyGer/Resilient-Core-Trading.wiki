@@ -37,9 +37,9 @@ In domain units the scenario is compact. The two sell orders are 300 lots (30,00
 700 lots (70,000 EUR) for S2; at a price of 11,000 ticks the notional is 11,000 × 300 =
 3,300,000 USD cents, or USD 33,000 per fill. The complete book state and the expected money are
 committed in
-[`fixtures/two-fill.json`](https://github.com/SergeyGer/Resilient-Core-Trading/blob/main/fixtures/two-fill.json),
+[`fixtures/two_fill.json`](https://github.com/SergeyGer/Resilient-Core-Trading/blob/main/fixtures/two_fill.json),
 with the smaller regression in
-[`fixtures/one-fill.json`](https://github.com/SergeyGer/Resilient-Core-Trading/blob/main/fixtures/one-fill.json).
+[`fixtures/one_fill.json`](https://github.com/SergeyGer/Resilient-Core-Trading/blob/main/fixtures/one_fill.json).
 
 ## Two genuine fills versus one repeated delivery
 
@@ -90,6 +90,11 @@ The first public demo runs the acceptance trade, repeats F2, and ends with the m
 USD 66,000, 82.5 % of the limit, one warning. The v0.1 operator view is deliberately smaller: a
 live journal view and fixed fixture controls, which is enough to show that the two fills and the
 turnover come from committed records rather than from the display layer.
+
+The `v1.4.0` release publishes a two-minute English-voiced walkthrough generated from a live run
+(terminal scenes from the run's real receipts and verifier verdicts, operator-console screenshots,
+committed narration). See [the demo-video note](https://github.com/SergeyGer/Resilient-Core-Trading/blob/main/docs/releases/demo-video.md) and the release
+assets; reproduction uses `scripts/build_demo_video.py`.
 
 ## Reproduce the demo
 

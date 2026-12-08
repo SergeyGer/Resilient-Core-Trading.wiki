@@ -10,6 +10,7 @@ what counts against the post-trade limit.
 
 | Guide | What it covers |
 | --- | --- |
+| [Market Context and Relevance](Market-Context) | The spot FX domain, trading life cycle, terminology and why the project matters |
 | [Overview and Streaming Demo](Overview-and-Streaming-Demo) | The acceptance trade, what the demo proves and how to reproduce it |
 | [Domain and Units](Domain-and-Units) | Integer ticks, lots, cents, matching rules and the canonical book hash |
 | [Architecture and Contracts](Architecture-and-Contracts) | Writer model, journal, snapshots, events and the API surface |
